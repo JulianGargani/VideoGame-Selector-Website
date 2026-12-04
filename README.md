@@ -1,8 +1,8 @@
 # drafter-deployment-template-v1
 Your first Drafter website!
-The following is the link to the final implementation of the website Game Selector! It provides recommendations to users on what they could play based on their game library
+The following is the link to the recording of the website Game Selector.
 
-Link: https://juliangargani.github.io/VideoGame-Selector-Website/ 
+Link:  https://docs.google.com/videos/d/1F7tJ0f7riIqj9Vya7-UfwDtDSkxHGZ7nyRqFOwox5Ew/play?usp=sharing 
 
 Best,
   Julian Gargani
